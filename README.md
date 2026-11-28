@@ -132,6 +132,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [3903-smallest-stable-index-i](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +221,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -248,6 +250,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [3727-maximum-alternating-sum-of-squares](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -312,6 +315,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1882-process-tasks-using-servers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting Sort
 |  |
 | ------- |
