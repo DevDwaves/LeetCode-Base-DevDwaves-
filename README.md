@@ -167,11 +167,13 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3310-remove-methods-from-project) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3534-path-existence-queries-in-a-graph-ii) |
