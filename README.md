@@ -53,6 +53,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1927-sum-game](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -102,6 +103,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1882-process-tasks-using-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -146,6 +148,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -452,4 +455,8 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
