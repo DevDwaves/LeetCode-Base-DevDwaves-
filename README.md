@@ -103,6 +103,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1882-process-tasks-using-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2295-replace-elements-in-an-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2747-count-zero-request-servers) |
@@ -148,6 +149,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -292,6 +294,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1260-shift-2d-grid](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3561-resulting-string-after-adjacent-removals) |
