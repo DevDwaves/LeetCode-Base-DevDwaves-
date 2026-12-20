@@ -107,6 +107,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -435,6 +436,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -473,4 +475,8 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
