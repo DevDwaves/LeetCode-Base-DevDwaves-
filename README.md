@@ -7,6 +7,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -250,6 +251,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -382,6 +384,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -390,6 +393,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/3310-remove-methods-from-project) |
