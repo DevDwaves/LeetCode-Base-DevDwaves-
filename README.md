@@ -372,6 +372,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0486-predict-the-winner) |
 | [1140-stone-game-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1510-stone-game-iv) |
@@ -379,6 +380,7 @@ Daily hunt of question on Leetcode while practicing DSA problem, daily streak pr
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/0486-predict-the-winner) |
 | [1140-stone-game-ii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/DevDwaves/LeetCode-Base-DevDwaves-/tree/master/1510-stone-game-iv) |
